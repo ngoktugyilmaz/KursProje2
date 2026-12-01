@@ -1,3 +1,4 @@
+import os,adminKontrol
 def GirisMenu():
     while True:
         print("GİRİŞ MENU")
@@ -7,16 +8,20 @@ def GirisMenu():
             break
 
         if girmeyolu=="veli":
-            girmesayisi=input("İlk girişiniz mi?(kaydol/giriş yap))").lower()
+            girmesayisi=input("Giriş yap(ilk girişinizse veya şifre unutulduysa önce şifre alın)\nŞifre al").lower()
 
-            if girmesayisi=="kaydol":
+            if girmesayisi=="şifre al":
                 Vusername=input("Velisi olduğunuz çocuğun adını ve soyadını girin: ")
-                Vpassword=input("Şifre girin: ")
-                Vemail=input("Email adresinizi girin: ")
+                VusernameD=f"GirisB/OgrenciB/{Vusername}"
+                if os.path.isfile(VusernameD):
+                    Vpassword=input("Şifre belirleyin: ")
+                else:
+                    print("Böyle bir kayıt yok") 
+               
                 GenelListe=open(f"GirisB/Ogrenciler Liste","a",encoding="utf8")
-                VeliDosya=open(f"GirisB/OgrenciB/{Vusername}","a",encoding="utf8")
-                GenelListe.write(f"{Vusername}\t{Vemail}\n")
-                VeliDosya.write(f"{Vusername}\t{Vpassword}\t{Vemail}")
+                VeliDosya=open(f"GirisB/OgrenciB/{Vusername}","w",encoding="utf8")
+                GenelListe.write(f"{Vusername}")
+                VeliDosya.write(f"{Vusername}\t{Vpassword}")
                 continue
                 
             
@@ -71,7 +76,16 @@ def GirisMenu():
 
                 if girilenYusername in yoneticiDSonH and girilenYpasword in yoneticiDSonH:
                     print("Sisteme başarıyla giriş yapıldı.")
-
+                    print("1-Öğrenci Sil")
+                    print("2-Öğrenci Ekle")
+                    print("3-Öğrencileri Liste")
+                    yazi=input("Seçimiz? ")
+                    if yazi == "1" :
+                        adminKontrol.ogrenciSil()
+                    elif yazi == "2" :
+                        adminKontrol.ogrenciEkle()
+                    elif yazi == "3" :
+                        adminKontrol.ogrenciListele()   
                 else:
                     print("Giriş Başarısız")
                     continue
