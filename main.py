@@ -1,0 +1,2 @@
+import GirisMenu
+GirisMenu.GirisMenu()

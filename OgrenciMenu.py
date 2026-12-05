@@ -1,5 +1,5 @@
-def OgrenciMenu():
-    """""
+def Menu():
+   
     print("Giriş başarılı")
     print("╔══════════════════════╗")
     print("║      VELİ MENU       ║")
@@ -12,6 +12,8 @@ def OgrenciMenu():
     print("╚══════════════════════╝")
     answer=input("Seçim? ")
     if answer=="ödevler" or "1":
-        OgrenciMenu.Odevler()
-    """
+        Odevler()
+   
     print("başarılı")
+def Odevler():
+     print("başarılı")

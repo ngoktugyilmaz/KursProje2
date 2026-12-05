@@ -16,6 +16,7 @@ def ogrenciSil():
                 continue
         else:
             print("Dosya bulunamadı")
+            
 def ogrenciEkle():
     kayitEdilecekOgrenci=input("Ad ve soyad giriniz: ") 
     OgrenciD=open(f"GirisB/OgrenciB/{kayitEdilecekOgrenci}","w",encoding="utf8")
@@ -25,6 +26,7 @@ def ogrenciListele():
     OgrenciLis=d.readlines()
     print("Öğrenciler Liste")
     print("═══════════════════════════")
+
     for kayit in OgrenciLis:
         temizk = kayit.strip() 
         parcalis = temizk.split(";")
