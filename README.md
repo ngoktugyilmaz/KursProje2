@@ -2,8 +2,6 @@
 
 Kurs öğrencilerinin yönetildiği, **Veli** ve **Yönetici** rollerine sahip konsol tabanlı öğrenci takip uygulaması.
 
-![Platform](https://img.shields.io/badge/platform-konsol-informational)
-![Durum](https://img.shields.io/badge/durum-aktif-brightgreen)
 
 ##  Hakkında
 
