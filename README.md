@@ -33,7 +33,7 @@ KursProje2, kurs öğrencilerinin bilgilerini yönetmek ve velilerin öğrencile
 ![Veli Menu](./images/velimenu.png)
 
 ### Yönetici Menüsü
-!Yonetici Menu](./images/adminmenu.png)
+![Yonetici Menu](./images/adminmenu.png)
 ## 🧭 Menü Akışı
 
 ```
