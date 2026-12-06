@@ -41,6 +41,8 @@ def ogrenciSil():
 def ogrenciEkle():
     kayitEdilecekOgrenci=input("Ad ve soyad giriniz: ") 
     OgrenciD=open(f"GirisB/OgrenciB/{kayitEdilecekOgrenci}","w",encoding="utf8")
+    GenelListe=open(f"GirisB/Ogrenciler Liste","a",encoding="utf8")
+    GenelListe.write(f"{kayitEdilecekOgrenci}\n")
     
 def ogrenciListele():
     d=open("GirisB/Ogrenciler Liste","r",encoding="utf8")

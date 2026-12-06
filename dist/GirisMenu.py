@@ -65,9 +65,9 @@ def GirisMenu():
 
                 if os.path.isfile(VusernameD):
                     Vpassword=input("Şifre belirleyin: ")
-                    GenelListe=open(f"GirisB/Ogrenciler Liste","a",encoding="utf8")
+                    
                     VeliDosya=open(f"GirisB/OgrenciB/{Vusername}","w",encoding="utf8")
-                    GenelListe.write(f"{Vusername}\n")
+                   
                     VeliDosya.write(f"{Vusername}\t{Vpassword}")
 
                 else:
