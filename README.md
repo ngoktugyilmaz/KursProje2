@@ -1,30 +1,30 @@
-# 📚 KursProje2
+#  KursProje2
 
 Kurs öğrencilerinin yönetildiği, **Veli** ve **Yönetici** rollerine sahip konsol tabanlı öğrenci takip uygulaması.
 
 ![Platform](https://img.shields.io/badge/platform-konsol-informational)
 ![Durum](https://img.shields.io/badge/durum-aktif-brightgreen)
 
-## 📖 Hakkında
+##  Hakkında
 
 KursProje2, kurs öğrencilerinin bilgilerini yönetmek ve velilerin öğrencilerini takip edebilmesi için geliştirilmiş bir konsol uygulamasıdır. Uygulama iki farklı kullanıcı rolü sunar:
 
 - **Yönetici:** Öğrenci ekleme, silme ve listeleme işlemlerini yapar.
 - **Veli:** Ödevleri, öğretmen notlarını ve giriş bilgilerini görüntüler.
 
-## ✨ Özellikler
+##  Özellikler
 
-### 👨‍👩‍👧 Veli Paneli
+###  Veli Paneli
 - **Ödevler:** Öğrencinin ödevlerini görüntüleme
 - **Öğretmen Notu:** Öğretmenin bıraktığı notları okuma
 - **Giriş Bilgileri:** Hesap giriş bilgilerini görüntüleme
 
-### 🛡️ Yönetici Paneli
+###  Yönetici Paneli
 - **Öğrenci Ekle:** Sisteme yeni öğrenci kaydetme
 - **Öğrenci Sil:** Kayıtlı öğrenciyi sistemden kaldırma
 - **Öğrenci Listele:** Tüm öğrencileri listeleme
 
-## 🖼️ Ekran Görüntüleri
+##  Ekran Görüntüleri
 
 ### Giriş Menüsü
 ![Giriş Menu](./images/girismenu.png)
@@ -34,7 +34,7 @@ KursProje2, kurs öğrencilerinin bilgilerini yönetmek ve velilerin öğrencile
 
 ### Yönetici Menüsü
 ![Yonetici Menu](./images/adminmenu.png)
-## 🧭 Menü Akışı
+##  Menü Akışı
 
 ```
 GİRİŞ MENÜ
@@ -49,21 +49,21 @@ GİRİŞ MENÜ
 └── 3 - Çıkış
 ```
 
-## 🚀 Kurulum
+##  Kurulum
 
 ```bash
 git clone https://github.com/ngoktugyilmaz/KursProje2.git
 cd KursProje2
 ```
 
-## ▶️ Kullanım
+##  Kullanım
 
 1. Projeyi kendi geliştirme ortamında (Visual Studio, IDE vb.) açıp derleyerek çalıştır.
 2. Giriş menüsünde rolüne ait numarayı yazıp **Enter**'a bas.
 3. Açılan menüden yapmak istediğin işlemin numarasını seç.
 4. Uygulamadan çıkmak için giriş menüsünde **3 - Çıkış** seçeneğini kullan.
 
-## 🗺️ Yol Haritası
+##  Yol Haritası
 
 - [x] Giriş menüsü ve rol seçimi
 - [x] Veli paneli
@@ -72,7 +72,7 @@ cd KursProje2
 - [ ] Öğretmen paneli
 - [ ] Verilerin kalıcı olarak saklanması
 
-## 🤝 Katkıda Bulunma
+##  Katkıda Bulunma
 
 1. Repoyu fork'la
 2. Yeni dal oluştur (`git checkout -b ozellik/yeni-ozellik`)
@@ -80,7 +80,7 @@ cd KursProje2
 4. Dalı push'la (`git push origin ozellik/yeni-ozellik`)
 5. Pull Request aç
 
-## 👤 Geliştirici
+##  Geliştirici
 
 **Göktuğ Yılmaz**
 GitHub: [@ngoktugyilmaz](https://github.com/ngoktugyilmaz)
