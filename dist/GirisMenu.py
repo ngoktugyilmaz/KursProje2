@@ -1,6 +1,6 @@
 
 def GirisMenu():
-    import os,adminKontrol,OgrenciMenu
+    import os,dist.adminKontrol as adminKontrol,OgrenciMenu
     while True:
         
         print("╔══════════════════════╗")
