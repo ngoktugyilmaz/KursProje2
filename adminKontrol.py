@@ -1,4 +1,25 @@
 import os
+def adminMenu():
+    print("╔══════════════════════╗")
+    print("║      ADMİN MENU      ║")
+    print("╠══════════════════════╣")
+    print("║                      ║")
+    print("║  1-Öğrenci Sil       ║")
+    print("║  2-Öğrenci Ekle      ║")
+    print("║  3-Öğrenci Listele   ║")
+    print("║                      ║")
+    print("╚══════════════════════╝")
+    Secim=input("Seçiminiz?")
+    if Secim=="1"or Secim=="2"or Secim=="3":
+        Secim=Secim
+    else:
+        Secim=Secim.lower()    
+    if Secim=="1"or Secim=="öğrenci sil":
+        ogrenciSil()
+    elif Secim=="2"or Secim=="öğrenci ekle":
+        ogrenciEkle()
+    elif Secim=="3"or Secim=="öğrenci listele":
+        ogrenciListele()
 def ogrenciSil():
     while True:
         silinecekOgrenciAd=input("Silinecek öğrencinin adını girin(Çıkmak için 'Çıkış' yazın): ")
@@ -29,6 +50,7 @@ def ogrenciListele():
 
     for kayit in OgrenciLis:
         temizk = kayit.strip() 
-        parcalis = temizk.split(";")
+        parcalis = temizk.split("\t")
         print(parcalis[0])
+
  

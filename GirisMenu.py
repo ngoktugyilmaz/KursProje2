@@ -14,25 +14,25 @@ def GirisMenu():
         print("╚══════════════════════╝")
         girmeyolu=input("Ne olarak gireceksiniz?")
 
-        if girmeyolu=="1"or"2"or"3":
+        if girmeyolu=="1"or girmeyolu=="2"or girmeyolu=="3":
             girmeyolu=girmeyolu
 
         else:
             girmeyolu=girmeyolu.lower()
 
-        if girmeyolu=="çıkış":
+        if girmeyolu=="çıkış"or girmeyolu=="3":
             break
 
-        if girmeyolu=="veli"or"1":
+        if girmeyolu=="veli"or girmeyolu=="1":
             girmesayisi=input("1-Giriş yap(ilk girişinizse veya şifre unutulduysa önce şifre alın)\n2-Şifre al\n")
             
-            if girmesayisi=="1"or"2":
+            if girmesayisi=="1"or girmesayisi=="2":
                 girmesayisi=girmesayisi
 
             else:
                 girmesayisi=girmesayisi.lower()
 
-            if girmesayisi=="giriş yap"or"1":
+            if girmesayisi=="giriş yap"or girmesayisi=="1":
                 girilenVusername=input("Velisi olduğunuz çocuğun adını ve soyadını girin: ")
                 girilenVpassword=input("Şifre girin: ")
 
@@ -41,6 +41,7 @@ def GirisMenu():
                     okunanODosya=OgrenciDosyaAdi.readlines()
 
                     for i in okunanODosya:
+                        ogrenciDSonH=[]
                         ayrilmisODosya=i.strip()
                         ogrenciDSonH=ayrilmisODosya.split("\t")
 
@@ -58,7 +59,7 @@ def GirisMenu():
                     print("Dosya bulunamadı")
                     continue
 
-            if girmesayisi=="şifre al"or"2":
+            if girmesayisi=="şifre al"or girmesayisi=="2":
                 Vusername=input("Velisi olduğunuz çocuğun adını ve soyadını girin: ")
                 VusernameD=f"GirisB/OgrenciB/{Vusername}"
 
@@ -66,7 +67,7 @@ def GirisMenu():
                     Vpassword=input("Şifre belirleyin: ")
                     GenelListe=open(f"GirisB/Ogrenciler Liste","a",encoding="utf8")
                     VeliDosya=open(f"GirisB/OgrenciB/{Vusername}","w",encoding="utf8")
-                    GenelListe.write(f"{Vusername}")
+                    GenelListe.write(f"{Vusername}\n")
                     VeliDosya.write(f"{Vusername}\t{Vpassword}")
 
                 else:
@@ -78,7 +79,7 @@ def GirisMenu():
                     
 
 
-        if girmeyolu == "yönetici"or"2":
+        if girmeyolu == "yönetici"or girmeyolu=="2":
             girmesayisi = input("İlk girişiniz mi?(evet/hayır)").lower()
 
             if girmesayisi == "evet":
@@ -102,19 +103,7 @@ def GirisMenu():
 
                 if girilenYusername in yoneticiDSonH and girilenYpasword in yoneticiDSonH:
                     print("Sisteme başarıyla giriş yapıldı.")
-                    print("1-Öğrenci Sil")
-                    print("2-Öğrenci Ekle")
-                    print("3-Öğrencileri Liste")
-                    yazi=input("Seçimiz?(Sadece rakam yazınız) ")
-
-                    if yazi == "1" :
-                        adminKontrol.ogrenciSil()
-
-                    elif yazi == "2" :
-                        adminKontrol.ogrenciEkle()
-
-                    elif yazi == "3" :
-                        adminKontrol.ogrenciListele()  
+                    adminKontrol.adminMenu()
 
                 else:
                     print("Giriş Başarısız")
