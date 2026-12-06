@@ -27,13 +27,13 @@ KursProje2, kurs öğrencilerinin bilgilerini yönetmek ve velilerin öğrencile
 ## 🖼️ Ekran Görüntüleri
 
 ### Giriş Menüsü
-![Giriş Menüsü](Ekran_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_2026-12-06_122459.png)
+![Giriş Menüsü](girismenu.png)
 
 ### Veli Menüsü
-![Veli Menüsü](Ekran_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_2026-12-06_122522.png)
+![Veli Menüsü](velimenu.png)
 
 ### Yönetici Menüsü
-![Yönetici Menüsü](Ekran_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_2026-12-06_122550.png)
+![Yönetici Menüsü](adminmenu.png)
 
 ## 🧭 Menü Akışı
 
